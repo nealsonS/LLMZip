@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "LLMZip"
+version = "0.1.0"
+description = "LLM Text Compressor"
+authors = [
+  { name="Divyajyoti Panda"}, 
+  { name="Darsh Shah"}, 
+  { name="Nealson Setiawan"}
+  ]
+dependencies = ["torch", "transformers", "accelerate", "tqdm", "python-dotenv"]
+
+[project.scripts]
+llmzip-cli = "llmzip.cli:app"
