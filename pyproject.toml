@@ -11,7 +11,8 @@ authors = [
   { name="Darsh Shah"}, 
   { name="Nealson Setiawan"}
   ]
+
 dependencies = ["torch", "transformers", "accelerate", "tqdm", "python-dotenv"]
 
 [project.scripts]
-llmzip-cli = "llmzip.cli:app"
+llmzip-cli = "llmzip.cli:cli"
